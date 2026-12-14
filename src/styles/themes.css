@@ -1,0 +1,210 @@
+/* Soft Editorial (Default) - Light Mode */
+:root,
+:root[data-theme='soft-editorial'][data-appearance='light'] {
+  --bg-app: #F7F4ED;
+  --bg-surface: #FDFBF7;
+  --bg-muted: #EFECE4;
+  --bg-nav: rgba(253, 251, 247, 0.94);
+  --bg-hero: #202E43;
+  --text-on-hero: #F7F4ED;
+  --text-on-hero-muted: rgba(247, 244, 237, 0.72);
+
+  --text-primary: #202E43;
+  --text-secondary: #4C5767;
+  --text-muted: #76736D;
+
+  --accent-navy: #202E43;
+  --accent-dusty-blue: #DCE4EC;
+  --accent-sage: #9EAD9C;
+  --accent-sage-strong: #4B6B4A;
+  --accent-sage-bg: rgba(158, 173, 156, 0.18);
+  --accent-coral: #CE8278;
+  --accent-coral-strong: #A94F44;
+  --accent-coral-bg: rgba(206, 130, 120, 0.16);
+
+  --btn-primary-bg: #202E43;
+  --btn-primary-text: #F7F4ED;
+  --btn-secondary-bg: #DCE4EC;
+  --btn-secondary-text: #202E43;
+
+  --border-subtle: rgba(32, 46, 67, 0.10);
+  --border-strong: rgba(32, 46, 67, 0.18);
+  --shadow-soft: 0 2px 10px rgba(32, 46, 67, 0.045);
+  --shadow-elevated: 0 10px 30px rgba(32, 46, 67, 0.10);
+  --backdrop-scrim: rgba(32, 46, 67, 0.42);
+}
+
+/* Soft Editorial - Dark Mode */
+:root[data-theme='soft-editorial'][data-appearance='dark'] {
+  --bg-app: #141922;
+  --bg-surface: #1C2330;
+  --bg-muted: #242D3C;
+  --bg-nav: rgba(24, 31, 42, 0.94);
+  --bg-hero: #202E43;
+  --text-on-hero: #F7F4ED;
+  --text-on-hero-muted: rgba(247, 244, 237, 0.72);
+
+  --text-primary: #F2EEE6;
+  --text-secondary: #C5C9D1;
+  --text-muted: #9B9891;
+
+  --accent-navy: #DCE4EC;
+  --accent-dusty-blue: #2D3B4F;
+  --accent-sage: #9EAD9C;
+  --accent-sage-strong: #A9C2A6;
+  --accent-sage-bg: rgba(158, 173, 156, 0.18);
+  --accent-coral: #CE8278;
+  --accent-coral-strong: #E39B91;
+  --accent-coral-bg: rgba(206, 130, 120, 0.18);
+
+  --btn-primary-bg: #DCE4EC;
+  --btn-primary-text: #202E43;
+  --btn-secondary-bg: #2A3547;
+  --btn-secondary-text: #F2EEE6;
+
+  --border-subtle: rgba(220, 228, 236, 0.11);
+  --border-strong: rgba(220, 228, 236, 0.22);
+  --shadow-soft: 0 2px 12px rgba(0, 0, 0, 0.24);
+  --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --backdrop-scrim: rgba(7, 10, 15, 0.65);
+}
+
+/* Theme 2: Sage Linen - Light */
+:root[data-theme='sage-linen'][data-appearance='light'] {
+  --bg-app: #F3F5F0;
+  --bg-surface: #FAFBF8;
+  --bg-muted: #E6EBE2;
+  --bg-nav: rgba(250, 251, 248, 0.94);
+  --bg-hero: #2B3D34;
+  --text-on-hero: #F7F9F5;
+  --text-on-hero-muted: rgba(247, 249, 245, 0.74);
+
+  --text-primary: #24332C;
+  --text-secondary: #4D5E56;
+  --text-muted: #76807A;
+
+  --accent-navy: #2B3D34;
+  --accent-dusty-blue: #DCE4DC;
+  --accent-sage: #7E9A81;
+  --accent-sage-strong: #3E6645;
+  --accent-sage-bg: rgba(126, 154, 129, 0.18);
+  --accent-coral: #C87E74;
+  --accent-coral-strong: #A65247;
+  --accent-coral-bg: rgba(200, 126, 116, 0.16);
+
+  --btn-primary-bg: #2B3D34;
+  --btn-primary-text: #F7F9F5;
+  --btn-secondary-bg: #E1E8DF;
+  --btn-secondary-text: #24332C;
+
+  --border-subtle: rgba(36, 51, 44, 0.10);
+  --border-strong: rgba(36, 51, 44, 0.18);
+  --shadow-soft: 0 2px 10px rgba(36, 51, 44, 0.045);
+  --shadow-elevated: 0 10px 30px rgba(36, 51, 44, 0.10);
+  --backdrop-scrim: rgba(28, 38, 33, 0.42);
+}
+
+/* Theme 2: Sage Linen - Dark */
+:root[data-theme='sage-linen'][data-appearance='dark'] {
+  --bg-app: #151C18;
+  --bg-surface: #1D2621;
+  --bg-muted: #26312B;
+  --bg-nav: rgba(25, 34, 29, 0.94);
+  --bg-hero: #25362D;
+  --text-on-hero: #F2F5F1;
+  --text-on-hero-muted: rgba(242, 245, 241, 0.74);
+
+  --text-primary: #EEF2EC;
+  --text-secondary: #BDC7BF;
+  --text-muted: #909992;
+
+  --accent-navy: #DCE5DC;
+  --accent-dusty-blue: #2F3E35;
+  --accent-sage: #8EA991;
+  --accent-sage-strong: #A5C4A8;
+  --accent-sage-bg: rgba(142, 169, 145, 0.18);
+  --accent-coral: #CE8278;
+  --accent-coral-strong: #E49E94;
+  --accent-coral-bg: rgba(206, 130, 120, 0.18);
+
+  --btn-primary-bg: #DCE5DC;
+  --btn-primary-text: #1F2D25;
+  --btn-secondary-bg: #2C3831;
+  --btn-secondary-text: #EEF2EC;
+
+  --border-subtle: rgba(220, 229, 220, 0.11);
+  --border-strong: rgba(220, 229, 220, 0.22);
+  --shadow-soft: 0 2px 12px rgba(0, 0, 0, 0.24);
+  --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --backdrop-scrim: rgba(7, 10, 8, 0.65);
+}
+
+/* Theme 3: Warm Clay - Light */
+:root[data-theme='terracotta-warmth'][data-appearance='light'] {
+  --bg-app: #F8F3EE;
+  --bg-surface: #FEFBF8;
+  --bg-muted: #F0E8E0;
+  --bg-nav: rgba(254, 251, 248, 0.94);
+  --bg-hero: #3B2D2A;
+  --text-on-hero: #FAF5F0;
+  --text-on-hero-muted: rgba(250, 245, 240, 0.74);
+
+  --text-primary: #332724;
+  --text-secondary: #62534F;
+  --text-muted: #8A7B77;
+
+  --accent-navy: #3B2D2A;
+  --accent-dusty-blue: #EBDED5;
+  --accent-sage: #9EAD9C;
+  --accent-sage-strong: #4A6A49;
+  --accent-sage-bg: rgba(158, 173, 156, 0.18);
+  --accent-coral: #C77667;
+  --accent-coral-strong: #A64D3E;
+  --accent-coral-bg: rgba(199, 118, 103, 0.16);
+
+  --btn-primary-bg: #3B2D2A;
+  --btn-primary-text: #FAF5F0;
+  --btn-secondary-bg: #ECE1D9;
+  --btn-secondary-text: #332724;
+
+  --border-subtle: rgba(59, 45, 42, 0.10);
+  --border-strong: rgba(59, 45, 42, 0.18);
+  --shadow-soft: 0 2px 10px rgba(59, 45, 42, 0.045);
+  --shadow-elevated: 0 10px 30px rgba(59, 45, 42, 0.10);
+  --backdrop-scrim: rgba(42, 31, 28, 0.42);
+}
+
+/* Theme 3: Warm Clay - Dark */
+:root[data-theme='terracotta-warmth'][data-appearance='dark'] {
+  --bg-app: #1B1615;
+  --bg-surface: #251F1D;
+  --bg-muted: #302826;
+  --bg-nav: rgba(32, 26, 25, 0.94);
+  --bg-hero: #362926;
+  --text-on-hero: #F8F3EE;
+  --text-on-hero-muted: rgba(248, 243, 238, 0.74);
+
+  --text-primary: #F4ECE7;
+  --text-secondary: #CBBFB9;
+  --text-muted: #9E928C;
+
+  --accent-navy: #EADCD4;
+  --accent-dusty-blue: #3C312E;
+  --accent-sage: #9EAD9C;
+  --accent-sage-strong: #ADC4AA;
+  --accent-sage-bg: rgba(158, 173, 156, 0.18);
+  --accent-coral: #D18477;
+  --accent-coral-strong: #E6A094;
+  --accent-coral-bg: rgba(209, 132, 119, 0.18);
+
+  --btn-primary-bg: #EADCD4;
+  --btn-primary-text: #2B201E;
+  --btn-secondary-bg: #362D2A;
+  --btn-secondary-text: #F4ECE7;
+
+  --border-subtle: rgba(234, 220, 212, 0.11);
+  --border-strong: rgba(234, 220, 212, 0.22);
+  --shadow-soft: 0 2px 12px rgba(0, 0, 0, 0.24);
+  --shadow-elevated: 0 12px 32px rgba(0, 0, 0, 0.45);
+  --backdrop-scrim: rgba(12, 9, 9, 0.65);
+}

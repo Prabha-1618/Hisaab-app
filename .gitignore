@@ -1,0 +1,22 @@
+node_modules
+dist
+.test-dist
+.DS_Store
+
+# Android generated files
+android/.gradle/
+android/**/build/
+android/local.properties
+android/.idea/
+
+# Signing keys - never upload
+*.jks
+*.keystore
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# TypeScript generated files
+*.tsbuildinfo
